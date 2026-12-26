@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef0ec;
+  --surface: #f8f9f5;
+  --text: #1d211c;
+  --dim: #5c665a;
+  --border: #d4d9cf;
+  --accent: #4a5d3a;
+  --on-accent: #f4f6ee;
+  --brick: #9a4a38;
+  --shoe: #d8e021;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171b16;
+    --surface: #20261f;
+    --text: #ecefe6;
+    --dim: #a7b09e;
+    --border: #333c30;
+    --accent: #9db884;
+    --on-accent: #171b16;
+    --brick: #d08a72;
+  }
+}
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+  body { background: var(--bg); }
+}
+.serif { font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; }
+.reveal { opacity: 1; transform: translateY(14px); filter: blur(6px); transition: opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1), filter .9s cubic-bezier(.22,1,.36,1); }
+.reveal.in { opacity: 1; transform: none; filter: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+}
+input.compare { -webkit-appearance: none; appearance: none; background: transparent; }
+input.compare::-webkit-slider-thumb { -webkit-appearance: none; background: transparent; border: 0; width: 44px; height: 100%; min-height: 200px; cursor: ew-resize; }
+input.compare::-webkit-slider-runnable-track { background: transparent; }
+input.compare::-moz-range-track { background: transparent; }
+input.compare::-moz-range-thumb { width: 44px; height: 200px; border: 0; background: transparent; cursor: ew-resize; }
