@@ -1,0 +1,42 @@
+<div align="center">
+
+# 4K Photo Studio
+
+### Same photo back. Only clearer.
+
+Identity, pose, framing and colors locked. No plastic skin, no relighting, no reshaping, no invented detail — with an honest flaw check on every result.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Identity locked](https://img.shields.io/badge/Identity_locked-111111?style=for-the-badge)
+![Verbatim prompt](https://img.shields.io/badge/Verbatim_prompt_included-111111?style=for-the-badge)
+
+**Built around one strict prompt most "enhancers" are too loose to follow — and a QC checklist that rejects face drift on sight.**
+
+</div>
+
+---
+
+## Why
+Most AI "enhancers" drift the face or smooth skin into plastic. This studio is built around one strict verbatim prompt (`docs/prompt-4k.md`) plus a dehaze option, with an honest flaw check on every result.
+## Features
+- One-prompt 4K enhancement, same framing/aspect, identity-locked
+- Before/after slider and gallery (see `src/`)
+- Dehaze soft-light option: black layer Soft Light 25–45% for contrast, white layer masked to background 10–25% to separate subject from haze (`docs/prompt-4k.md`)
+- QC checklist: identity/pose/framing unchanged, pores/hair/fabric real, no text, no hallucinated detail, side-by-side vs original
+- Related prompts documented: Minecraft background, Professional Portrait (run on request)
+## How to use
+1. Open the app / give `docs/prompt-4k.md` to any image-edit model with your photo.
+2. Keep the prompt verbatim; only add "remove any Before/After label" if present.
+3. Compare side by side. Reject face drift, plastic skin, changed clothing/background, or invented text.
+## Repo layout
+`src/` app source (placeholder media only) · `docs/prompt-4k.md` full prompts + QC · `samples/` notes
+## Tech
+TypeScript / React client, server actions, SQLite schema in `src/drizzle/` (database itself excluded).
+## Status
+Built Dec 2026. License: see `LICENSE-NOTE.md`.
+## Privacy / safety
+No credentials, emails, personal photos, account data, or databases are included. Sample media is AI-generated or placeholder. Verify rights before using third-party characters, brands, music, or photos.
+
+## Source code
+Full app source included: `src/client/src/` (App.tsx, main.tsx, api.ts), `src/server/src/` (actions.ts, schema.ts), `client/index.html`, `package.json`, tsconfig. Prompts in `docs/prompt-4k.md` work standalone with any image-edit model.
