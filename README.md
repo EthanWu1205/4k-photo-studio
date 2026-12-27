@@ -15,6 +15,11 @@ Identity, pose, framing and colors locked. No plastic skin, no relighting, no re
 
 </div>
 
+
+![Before and after lake](samples/before-after-lake.webp)
+
+Sample pair made for this repo. Left is hazy and soft. Right is the same scene, clear. No people in the sample.
+
 ---
 
 ## Why
